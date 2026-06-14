@@ -150,7 +150,7 @@ export function intensityTrendOption(): EChartsOption {
 }
 
 export function strategyAnalysisOption(): EChartsOption {
-  return comboOption(['球磨机', '榨泥机', '打浆机', '成型设备'], [
+  return comboOption(['反应釜搅拌设备', '中和釜搅拌设备', '打料泵', '真空泵'], [
     { name: '实际能耗', type: 'bar', color: '#0099ff', data: [180, 140, 160, 130] },
     { name: '理论能耗', type: 'bar', color: '#ff9500', data: [150, 110, 130, 115] },
     { name: '节能潜力', type: 'line', color: '#52c41a', data: [30, 30, 30, 15] }
